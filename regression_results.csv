@@ -1,0 +1,3 @@
+Model,MAE,R2 Score
+Decision Tree,47.05,0.3264
+Random Forest,44.05,0.4428

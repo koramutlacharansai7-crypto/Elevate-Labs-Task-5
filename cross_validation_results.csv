@@ -1,0 +1,3 @@
+Model,Mean Accuracy (%),Standard Deviation
+Decision Tree,91.65,1.79
+Random Forest,96.26,1.79
